@@ -3,29 +3,208 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Character Line-UP</title>
-    <link rel="stylesheet" href="css/flexboxgrid.min.css">
-    <link rel="stylesheet" href="css/index.css">
+    <title>Ensayo React</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flexboxgrid/6.3.1/flexboxgrid.min.css">
+
+    <style>
+
+        *{
+            box-sizing: border-box;
+            padding: 0;
+            margin: 0;
+        }
+
+        body{
+            background: linear-gradient(to right, #1a1a2e, #16213e, #0f3460);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 20px;
+            color: white;
+        }
+
+        .titulo{
+            width: 100%;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .titulo h1{
+            font-size: 45px;
+            color: #ff9f1c;
+            margin-bottom: 10px;
+            text-shadow: 0px 0px 10px rgba(255,159,28,0.7);
+        }
+
+        .titulo p{
+            color: #f1f1f1;
+            font-size: 18px;
+        }
+
+        .caja{
+            border: 2px solid #ff9f1c;
+            border-radius: 18px;
+            min-height: 35vh;
+            padding: 20px;
+            background-color: rgba(255,255,255,0.06);
+            margin-bottom: 20px;
+            transition: 0.3s;
+            overflow-y: auto;
+            backdrop-filter: blur(5px);
+        }
+
+        .caja:hover{
+            transform: translateY(-5px);
+            box-shadow: 0px 0px 18px #ff9f1c;
+            background-color: rgba(255,255,255,0.1);
+        }
+
+        .caja h2{
+            text-align: center;
+            margin-bottom: 15px;
+            color: #ff9f1c;
+        }
+
+        .caja p{
+            text-align: justify;
+            line-height: 1.7;
+            font-size: 15px;
+            color: #f8f9fa;
+        }
+
+        .footer{
+            text-align: center;
+            margin-top: 20px;
+            color: #d6d6d6;
+            font-size: 14px;
+        }
+
+    </style>
+
 </head>
+
 <body>
-    <div class="container-fluid">
-        <div class="row">
-            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 col-xxl-3 a">A</div>
-            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 col-xxl-3 a">A</div>
-            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 col-xxl-3 a">A</div>
-            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 col-xxl-3 a">A</div>
-            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 col-xxl-3 a">A</div>
-            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 col-xxl-3 a">A</div>
-            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 col-xxl-3 a">A</div>
-            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 col-xxl-3 a">A</div>
-            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 col-xxl-3 a">A</div>
-            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 col-xxl-3 a">A</div>
-            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 col-xxl-3 a">A</div>
-            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 col-xxl-3 a">A</div>
-            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 col-xxl-3 a">A</div>
-            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 col-xxl-3 a">A</div>
-            <div class="col-xs-3 col-sm-3 col-md-3 col-lg-3 col-xl-3 col-xxl-3 a">A</div>
-        </div>
+
+    <div class="titulo">
+        <h1>React Documentary</h1>
+        <p>Cómo un pequeño grupo de desarrolladores creó React</p>
     </div>
+
+    <div class="container-fluid row">
+
+        <div class="col-lg-4 caja">
+
+            <h2>Introducción</h2>
+
+            <p>
+                El desarrollo de la tecnología frontend ha evolucionado constantemente.
+                El documental muestra cómo un pequeño grupo de desarrolladores creó React
+                para solucionar problemas relacionados con JavaScript y la construcción
+                de interfaces web complejas.
+            </p>
+
+        </div>
+
+        <div class="col-lg-4 caja">
+
+            <h2>Código Spaghetti</h2>
+
+            <p>
+                Uno de los mayores problemas era el “código spaghetti”, un código desordenado
+                generado al mezclar JavaScript, CSS y HTML. Esto dificultaba el mantenimiento
+                de las aplicaciones y aumentaba los errores.
+            </p>
+
+        </div>
+
+        <div class="col-lg-4 caja">
+
+            <h2>JSX y XML</h2>
+
+            <p>
+                React introdujo JSX, una extensión de JavaScript que permite escribir estructuras
+                similares a XML. Esto ayudó a organizar mejor el código y facilitó la creación
+                de interfaces más limpias y comprensibles.
+            </p>
+
+        </div>
+
+        <div class="col-lg-4 caja">
+
+            <h2>Frontend</h2>
+
+            <p>
+                React revolucionó la tecnología frontend al permitir trabajar con componentes
+                reutilizables. Esto hizo que las aplicaciones fueran más rápidas y fáciles
+                de actualizar.
+            </p>
+
+        </div>
+
+        <div class="col-lg-4 caja">
+
+            <h2>Virtual DOM</h2>
+
+            <p>
+                El Virtual DOM fue una de las mayores innovaciones de React. Gracias a esta
+                tecnología, JavaScript podía actualizar únicamente las partes necesarias de
+                la interfaz, mejorando el rendimiento.
+            </p>
+
+        </div>
+
+        <div class="col-lg-4 caja">
+
+            <h2>Markup Language</h2>
+
+            <p>
+                HTML es un markup language basado en hypertext. React cambió la manera en que
+                se utilizaban estas tecnologías al integrarlas de forma más eficiente con
+                JavaScript.
+            </p>
+
+        </div>
+
+        <div class="col-lg-4 caja">
+
+            <h2>React Native</h2>
+
+            <p>
+                El documental también muestra cómo React evolucionó hacia React Native,
+                permitiendo crear aplicaciones móviles utilizando los mismos principios
+                de React y JavaScript.
+            </p>
+
+        </div>
+
+        <div class="col-lg-4 caja">
+
+            <h2>Innovación</h2>
+
+            <p>
+                Aunque muchos desarrolladores criticaron React al inicio, el pequeño grupo
+                continuó trabajando y demostrando que esta herramienta podía transformar
+                el desarrollo web moderno.
+            </p>
+
+        </div>
+
+        <div class="col-lg-4 caja">
+
+            <h2>Conclusión</h2>
+
+            <p>
+                React logró cambiar la forma de construir aplicaciones gracias al uso de
+                JSX, JavaScript y componentes reutilizables. Actualmente sigue siendo una
+                de las tecnologías frontend más importantes del mundo.
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>Ensayo React - SENA 2026</p>
+    </div>
+
 </body>
 </html>
